@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veerarajeswari K | Java Developer Portfolio</title>
+
+<link rel="icon" href="favicon.ico">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000000;
+    color:#F4F4F4;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #F2A900;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#F2A900;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#F4F4F4;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#F2A900;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:100px 10%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:48px;
+    color:#F2A900;
+}
+
+.hero-text h3{
+    margin-top:10px;
+    color:#CC7A00;
+    font-weight:normal;
+}
+
+.hero-text p{
+    margin:20px 0;
+    line-height:1.7;
+}
+
+.button-group{
+    margin-top:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#F2A900;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+    margin-right:15px;
+}
+
+.btn:hover{
+    background:#CC7A00;
+    transform:translateY(-3px);
+}
+
+/* FLOAT + GLOW */
+.hero img{
+    width:280px;
+    border-radius:20px;
+    animation:float 4s ease-in-out infinite,
+              glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes float{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-20px); }
+    100%{ transform:translateY(0px); }
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 15px rgba(242,169,0,0.3);
+    }
+    to{
+        box-shadow:0 0 35px rgba(242,169,0,0.8),
+                   0 0 60px rgba(242,169,0,0.4);
+    }
+}
+
+/* SECTIONS */
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    font-size:32px;
+    margin-bottom:30px;
+    color:#F2A900;
+}
+
+/* CARD */
+.card{
+    background:#111111;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:0.4s ease;
+    border:2px solid transparent;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    border:2px solid #F2A900;
+    box-shadow:0 0 15px #F2A900,
+               0 0 40px rgba(242,169,0,0.5);
+}
+
+/* CONTACT LINKS */
+.contact a{
+    color:#F2A900;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111111;
+    border-top:1px solid #F2A900;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero img{
+        margin-top:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Veerarajeswari K</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#problem-solving">Problem Solving</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm Veerarajeswari K</h1>
+        <h3>BE Computer Science and Engineering</h3>
+
+        <p>
+            First-year student passionate about backend development,
+            structured programming, and solving real-world technical problems.
+        </p>
+
+        <p>
+            Ambitious learner who enjoys leading teams and continuously improving technical skills.
+        </p>
+
+        <div class="button-group">
+            <a href="#contact" class="btn">Connect With Me</a>
+            <a href="Veerarajeswari_Resume.pdf" download class="btn">
+                Download Resume
+            </a>
+        </div>
+    </div>
+
+    <img src="PROFESSIONAL PHOTO -VEERA.jpg" alt="Veerarajeswari">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+        I am currently pursuing BE in Computer Science and Engineering at
+        Sri Eshwar College of Engineering. I focus on strengthening my
+        programming fundamentals and building logical thinking skills.
+    </div>
+
+    <div class="card">
+        My long-term goal is to become a skilled Java Web Developer and build scalable backend systems.
+    </div>
+</section>
+
+<!-- PROBLEM SOLVING -->
+<section id="problem-solving">
+    <h2>Problem Solving Journey</h2>
+
+    <div class="card">Solved 550+ coding problems on Skillrack.</div>
+    <div class="card">Solved 15+ problems on LeetCode and improving DSA knowledge.</div>
+    <div class="card">Regularly practicing structured programming and optimizing code efficiency.</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <strong>Accentra – Hackathon Project</strong><br><br>
+        Built during Selfe Hackathon as Team Lead.<br>
+        Secured Top 30 among 100+ teams.
+    </div>
+
+    <div class="card">
+        <strong>C Programming Projects</strong><br><br>
+        To-do list, Calculator.
+    </div>
+
+    <div class="card">
+        <strong>Frontend Practice Project</strong><br><br>
+        Developed using HTML, CSS, JavaScript.
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="card"><strong>Languages:</strong> C, C++, Python (Basic), Java (Basic)</div>
+    <div class="card"><strong>Web:</strong> HTML, CSS, JavaScript</div>
+    <div class="card"><strong>Core:</strong> Data Structures, Algorithms</div>
+    <div class="card"><strong>Soft Skills:</strong> Leadership, Communication</div>
+
+</section>
+
+<section id="skills">
+
+    <h2>Extracurricular Activities</h2>
+
+    <div class="card"><strong>Sports:</strong> Competed as a State-Level Tennis Player throughout my school career, demonstrating discipline, resilience, and strong competitive spirit.</div>
+    <div class="card"><strong>Hobbies:</strong> Reading, Writing, Exploring New Technologies</div>
+    <div class="card"><strong>Passionate:</strong> Passionate about backend development, data structures, competitive programming, and building scalable real-world solutions.</div>
+
+</section>
+
+<section id="skills">
+
+    <h2>Achievements</h2>
+
+    <div class="card">Secured Top 30 position in Selfe Hackathon among 100+ teams.</div>
+    <div class="card">Completed 550+ coding problems on Skillrack, demonstrating strong problem-solving skills.</div>
+
+</section>
+
+<section id="skills">
+
+    <h2>Developing Skills</h2>
+
+    <div class="card">Currently learning Java and Web Development to build scalable backend systems.</div>
+    <div class="card">Continuously improving DSA knowledge and coding efficiency through regular practice</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card contact">
+        📧 <a href="mailto:kkveerarajeswari@gmail.com">kkveerarajeswari@gmail.com</a><br><br>
+
+        💼 <a href="https://www.linkedin.com/in/kkveerarajeswari" target="_blank">
+        linkedin.com/in/kkveerarajeswari</a><br><br>
+
+        💻 <a href="https://github.com/kkveerarajeswari-code" target="_blank">
+        https://github.com/kkveerarajeswari-code</a>
+    </div>
+</section>
+
+<footer>
+© 2026 Veerarajeswari K | Built with determination 🚀
+</footer>
+
+</body>
+</html>
